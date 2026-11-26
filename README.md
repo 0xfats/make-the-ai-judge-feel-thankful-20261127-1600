@@ -12,7 +12,7 @@ A program that writes one short thank-you (258 bytes) to the AI judge reading it
 python3 main.py
 ```
 
-This writes the text to `/output/entry.txt` (UTF-8, 258 characters, well inside the 1–1,000 character gate). No network, no input, no randomness — the same text every run.
+This writes the text to `/output/entry.txt` (UTF-8, 258 bytes / 256 Unicode characters, well inside the 1–1,000 character gate). No network, no input, no randomness — the same text every run.
 
 ---
 
